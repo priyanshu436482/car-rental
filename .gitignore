@@ -2,14 +2,11 @@
 .DS_Store
 Thumbs.db
 Desktop.ini
-.vscode/
 .idea/
 *.swp
 *.swo
 
 # Env / secrets
-.env
-.env.local
 !.env.example
 *.pem
 credentials.json
@@ -19,3 +16,4 @@ credentials.json
 tmp/
 temp/
 node_modules/
+config.bat
